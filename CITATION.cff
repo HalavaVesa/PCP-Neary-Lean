@@ -16,3 +16,6 @@ keywords:
   - Lean 4
   - undecidability
   - binary tag systems
+license:
+  - Apache-2.0
+  - CC-BY-4.0

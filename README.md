@@ -37,3 +37,9 @@ LEAN_PACKAGES=/absolute/path/to/.lake/packages bash experiments/verify-independe
 Halava, V., Neary, T., & Salo, V. *Lean Formalization of PCP(4) Undecidability via Binary Tag Systems* (version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25558331
 
 The [PCP5 source snapshot](references/PCP5/lean) supplies the cyclic simulation and computability results. All 127 files are byte-for-byte copies selected from Vesa Halava, [*Lean Formalization of PCP(5) Undecidability*](https://doi.org/10.5281/zenodo.24778217), version 1.0.0, Zenodo (2026), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The four-pair construction and its interfaces to that development are in [lean/NearyPCP4](lean/NearyPCP4).
+
+## Licensing
+
+The new code, scripts and documentation are licensed under [Apache 2.0](LICENSE).
+The files under `references/PCP5/lean/` retain [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
+See [NOTICE](NOTICE) for attribution and the scope of each licence.
