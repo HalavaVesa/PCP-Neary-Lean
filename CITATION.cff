@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software when using this formalization."
+type: software
+title: "Lean Formalization of PCP(4) Undecidability via Binary Tag Systems"
+version: "1.0.0"
+doi: "10.5281/zenodo.25558331"
+authors:
+  - family-names: Halava
+    given-names: Vesa
+  - family-names: Neary
+    given-names: Turlough
+  - family-names: Salo
+    given-names: Ville
+keywords:
+  - Post correspondence problem
+  - Lean 4
+  - undecidability
+  - binary tag systems
